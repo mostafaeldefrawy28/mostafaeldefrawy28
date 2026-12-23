@@ -10,9 +10,11 @@ DevOps Engineer based in Cairo, Egypt, focused on AWS infrastructure, Kubernetes
 - [Microservices DevSecOps](https://github.com/mostafaeldefrawy28/microservices-devsecops) — React, Flask and PostgreSQL with reproducible frontend builds, Helm deployment and database Secret integration.
 - [LaravelOps Enterprise Platform](https://github.com/mostafaeldefrawy28/laravelops-enterprise-platform) — Modernized legacy Laravel application, non-root Docker image and automated application, infrastructure and security checks.
 - [Enterprise DevOps Blogging Platform](https://github.com/mostafaeldefrawy28/enterprise-devops-blogging-platform) — Spring Boot 4 and Java 17 application with container build, Helm chart and GitHub Actions validation.
-- [Linux VM & Ansible Lab](https://github.com/mostafaeldefrawy28/linux-vm-ansible-lab) — Reproducible Vagrant Linux lab with Ansible roles, static validation and documented runtime verification steps. See also [Linux Infrastructure Automation](https://github.com/mostafaeldefrawy28/linux-infrastructure-automation-ansible).
+- [Zero-Downtime Kubernetes Delivery](https://github.com/mostafaeldefrawy28/zero-downtime-kubernetes-delivery) — Kubernetes progressive delivery lab with Argo Rollouts, Istio, GitOps and observability.
+- [Terraform Security & AWS Cost Optimization](https://github.com/mostafaeldefrawy28/terraform-security-aws-cost-optimization) — Secure, cost-optimized AWS infrastructure with Terraform, OPA/Conftest policy checks and CI security scanning.
+- [Linux Automation Lab](https://github.com/mostafaeldefrawy28/linux-automation-lab) — Reproducible Linux administration with Ansible roles and a three-VM Vagrant lab.
 
-GitHub Actions validates the featured repositories, and Dependabot tracks dependency updates. The latest main-branch checks were green when verified on December 22, 2026.
+GitHub Actions validates the featured repositories, and Dependabot tracks dependency updates. The latest main-branch checks were green when verified on December 23, 2026.
 
 ## Skills
 
