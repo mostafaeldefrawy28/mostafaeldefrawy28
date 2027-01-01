@@ -7,14 +7,15 @@ DevOps Engineer based in Cairo, Egypt, focused on AWS infrastructure, Kubernetes
 ## Featured projects
 
 - [Production EKS DevSecOps Platform](https://github.com/mostafaeldefrawy28/production-eks-devsecops-platform) — Spring Boot 4 service, Terraform environments, Helm/GitOps delivery design and observability validation.
-- [Microservices DevSecOps](https://github.com/mostafaeldefrawy28/microservices-devsecops) — React, Flask and PostgreSQL with reproducible frontend builds, Helm deployment and database Secret integration.
+- [Microservices DevSecOps](https://github.com/mostafaeldefrawy28/microservices-devsecops) — React, Flask and PostgreSQL with reproducible frontend builds, Helm deployment and the ECS backend database password delivered through AWS Secrets Manager with a scoped execution role.
 - [LaravelOps Enterprise Platform](https://github.com/mostafaeldefrawy28/laravelops-enterprise-platform) — Modernized legacy Laravel application, non-root Docker image and automated application, infrastructure and security checks.
 - [Enterprise DevOps Blogging Platform](https://github.com/mostafaeldefrawy28/enterprise-devops-blogging-platform) — Spring Boot 4 and Java 17 application with container build, Helm chart and GitHub Actions validation.
-- [Zero-Downtime Kubernetes Delivery](https://github.com/mostafaeldefrawy28/zero-downtime-kubernetes-delivery) — Kubernetes progressive delivery lab with Argo Rollouts, Istio, GitOps and observability.
-- [Terraform Security & AWS Cost Optimization](https://github.com/mostafaeldefrawy28/terraform-security-aws-cost-optimization) — Secure, cost-optimized AWS infrastructure with Terraform, OPA/Conftest policy checks and CI security scanning.
+- [Zero-Downtime Kubernetes Delivery](https://github.com/mostafaeldefrawy28/zero-downtime-kubernetes-delivery) — Kubernetes progressive delivery lab with Argo Rollouts, Istio and GitOps, including an opt-in guarded canary with preflight probes, automatic abort on faults and tested recovery.
+- [Terraform Security & AWS Cost Optimization](https://github.com/mostafaeldefrawy28/terraform-security-aws-cost-optimization) — Secure, cost-optimized AWS infrastructure with Terraform, OPA/Conftest policy checks and CI security scanning and paginated EC2 inventory automation with regression tests.
 - [Linux Automation Lab](https://github.com/mostafaeldefrawy28/linux-automation-lab) — Reproducible Linux administration with Ansible roles and a three-VM Vagrant lab.
+- [Monitoring & Alerting Platform](https://github.com/mostafaeldefrawy28/kubernetes-monitoring-stack) — Prometheus and Grafana observability lab with Gunicorn multiprocess metrics aggregation and a verified alert firing/resolution lifecycle.
 
-GitHub Actions validates the featured repositories, and Dependabot tracks dependency updates. The latest main-branch checks were green when verified on December 23, 2026.
+GitHub Actions validates the featured repositories, and Dependabot tracks dependency updates. The latest merged work was verified with green CI on the exact head commits on January 1, 2027.
 
 ## Skills
 
